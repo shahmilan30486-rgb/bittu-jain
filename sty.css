@@ -1,0 +1,43 @@
+#num1,#num2{
+    font-size: 50px;
+    text-align: center;
+    background-color: #eaeef0;
+    border: 3px solid black;
+    border-radius: 5px;
+    color:white;
+}
+
+#dv{
+    background: #1e293b;
+    padding:30px;
+    border-radius: 28px;
+    box-shadow: 0 25px 50px -12px rgb(0, 0, 0 ,0.5);
+    width:650px;
+    margin: auto;
+}
+#result{
+    font-size: 50px;
+    text-align: center;
+    background-color: rgb(220, 201, 201);
+    border: 3px solid black;
+    border-radius: 5px;
+}
+table, tr, th{
+margin-left: auto;
+margin-right: auto;
+margin-top: auto;
+margin-bottom: auto;
+border: 1px solid black;
+border-collapse: collapse;
+border: 3px solid black;
+border-radius: 5px;
+}
+button{
+padding: 20px;
+font-size: 100px;
+width: 100%;
+background-color: #E7DFC6;
+border: 3px solid black;
+border-radius: 5px;
+}
+
